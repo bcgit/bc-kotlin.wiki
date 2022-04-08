@@ -3,7 +3,7 @@ The Kotlin API is a Kotlin wrapper that goes on top of either Bouncy Castle or B
 The solution was to build a Kotlin wrapper on top of the BC APIs, as it is small and written at a higher level, it is easy to customize and heavily typed so that algorithms use can be enforced at compile time. And since it is a wrapper, only one FIPS API is required, which in some cases results in a lot less paperwork.
 
 # If you want to try it out
-The [Kotlin API](https://github.com/bcgit/bc-kotlin) is easily installed on your system, product or device. For more information, see [How to use the Bouncy Castle Kotlin API](https://doc.primekey.com/bouncycastle/how-to-guides-pki-at-the-edge/how-to-use-the-bouncy-castle-kotlin-api). In addition, there is also an online training, [PKI at the Edge part 3 - Keeping it simple with the Kotlin API](https://www.youtube.com/watch?v=W9bR014L2SQ&t=2870s).
+The [Kotlin API](https://github.com/bcgit/bc-kotlin) is easily installed on your system, product or device. For more information, see [How to use the Bouncy Castle Kotlin API](https://doc.primekey.com/x/VQ3NAg). In addition, there is also an online training, [PKI at the Edge part 3 - Keeping it simple with the Kotlin API](https://www.youtube.com/watch?v=W9bR014L2SQ&t=2870s).
 
 The current version of the Kotlin API supports
 * Key Pair Generation 
@@ -14,6 +14,6 @@ The current version of the Kotlin API supports
 In the online training you get an introduction to these function calls and you will also learn a bit about the use of KeyStores for FIPS and non-FIPS.
 
 # For more information
-* [How to use the Bouncy Castle Kotlin API](https://doc.primekey.com/bouncycastle/how-to-guides-pki-at-the-edge/how-to-use-the-bouncy-castle-kotlin-api)
+* [How to use the Bouncy Castle Kotlin API](https://doc.primekey.com/x/VQ3NAg)
 * [Download and detailed information](https://github.com/bcgit/bc-kotlin)
 * [Training: PKI at the Edge part 3 - Keeping it simple with the Kotlin API](https://www.youtube.com/watch?v=W9bR014L2SQ&t=2870s)
